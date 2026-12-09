@@ -1,0 +1,10 @@
+.box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 240px;
+  background: #f3e8ff;
+  border-radius: 12px;
+  color: #581c87;
+  font-weight: bold;
+}
